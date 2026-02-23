@@ -1,5 +1,7 @@
 # VisionXLab Plugins
 
+![VisionXLab Plugins Banner](banner.png)
+
 > **AI video prompt generator for Claude Code and Cowork** — generate production-ready prompts for Kling AI, Runway Gen-4, Google Veo 3, and Hailuo AI with a single command.
 > The fastest way to go from idea to AI video prompt, directly inside your AI coding assistant.
 
