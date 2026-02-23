@@ -1,0 +1,20 @@
+{
+  "name": "visionxlab-plugins",
+  "displayName": "VisionXLab Plugins",
+  "version": "2.0.0",
+  "description": "Professional AI video prompt generation for Kling AI, Runway Gen-4, Google Veo 3, and Hailuo. Includes prompt improvement, cross-model translation, and intelligent auto-routing. Built by Vision Lab Agency.",
+  "author": {
+    "name": "Vision Lab Agency",
+    "email": "app@visionxlab.cz",
+    "url": "https://visionxlab.cz"
+  },
+  "license": "MIT",
+  "skills": [
+    "skills/universal-director",
+    "skills/kling-prompt",
+    "skills/runway-prompt",
+    "skills/veo-prompt",
+    "skills/hailuo-prompt",
+    "skills/prompt-improver"
+  ]
+}
