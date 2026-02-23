@@ -28,18 +28,19 @@ When model is `auto`, choose based on content type:
 
 ## Behavior
 
-1. Read the relevant skill for the target model using the `visionxlab-plugins` plugin skills:
-   - `kling` → invoke the **kling-prompt** skill
-   - `runway` → invoke the **runway-prompt** skill
-   - `veo` → invoke the **veo-prompt** skill
-   - `hailuo` → invoke the **hailuo-prompt** skill
-   - `auto` → invoke **universal-director** to select the best model, then apply that model's skill
-   - `all` → apply all four model skills sequentially
-   - `improve` or `translate` → invoke the **prompt-improver** skill first, then the target model skill
+Use the skill tool with the `visionxlab-plugins` plugin to load the correct skill:
 
-2. Follow ALL rules in the invoked skill — structure, word count, formatting, output format.
+- `kling` → use skill `visionxlab-plugins:kling-prompt`
+- `runway` → use skill `visionxlab-plugins:runway-prompt`
+- `veo` → use skill `visionxlab-plugins:veo-prompt`
+- `hailuo` → use skill `visionxlab-plugins:hailuo-prompt`
+- `auto` → use skill `visionxlab-plugins:universal-director` to select model, then apply that model's skill
+- `all` → apply all four model skills sequentially
+- `improve` or `translate` → use skill `visionxlab-plugins:prompt-improver`, then the target model's skill
 
-3. Output the final prompt text ready to copy-paste into the target platform (Kling, Runway, Veo 3, Hailuo, or Freepik Spaces).
+Follow ALL rules in the loaded skill — structure, word count, formatting, output format.
+
+Output the final prompt text ready to copy-paste into the target platform (Kling, Runway, Veo 3, Hailuo).
 
 ## Output Format
 

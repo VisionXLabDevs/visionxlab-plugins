@@ -9,6 +9,9 @@
     "url": "https://visionxlab.cz"
   },
   "license": "MIT",
+  "commands": [
+    "commands/videoprompt"
+  ],
   "skills": [
     "skills/universal-director",
     "skills/kling-prompt",
