@@ -1,6 +1,18 @@
 # VisionXLab Plugins
 
-Professional AI video prompt generation suite for Claude Code and Cowork.
+> **AI video prompt generator for Claude Code and Cowork** — generate production-ready prompts for Kling AI, Runway Gen-4, Google Veo 3, and Hailuo AI with a single command.
+> The fastest way to go from idea to AI video prompt, directly inside your AI coding assistant.
+
+Generate optimized AI video prompts for every major video model without switching tools or tabs.
+One `/videoprompt` command auto-routes your concept to the right model — cinematic, dialogue, transformation, or product ad.
+
+Built for video marketers, content teams, and AI-native agencies who produce AI-generated video at scale.
+Works as a Claude Code plugin and Cowork integration — install once, prompt smarter across Kling, Runway, Veo, and Hailuo.
+
+Open source and free to use, maintained by Vision Lab Agency — the team that runs campaigns on all four models daily.
+*The AI writes the prompts. The AI makes the video. We're just here for the vibes — and the invoices.*
+
+---
 
 **Version:** 2.0.0 | **Author:** Vision Lab Agency | **Contact:** app@visionxlab.cz
 
